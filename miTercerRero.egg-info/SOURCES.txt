@@ -1,0 +1,7 @@
+README.md
+setup.py
+miTercerRepo/__init__.py
+miTercerRero.egg-info/PKG-INFO
+miTercerRero.egg-info/SOURCES.txt
+miTercerRero.egg-info/dependency_links.txt
+miTercerRero.egg-info/top_level.txt
